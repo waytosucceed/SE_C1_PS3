@@ -1,0 +1,122 @@
+{
+  "heading": "Multiplication and division strategies ",
+  "topics": [
+    {
+      "heading": "Multiplication and division strategies ",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "A student is solving 144 × 5. He writes:<br>144 ÷ 2 = 72<br>What should be the next step?",
+    "options": [
+      { "text": "Multiply 72 × 10" },
+      { "text": "Multiply 144 × 5" },
+      { "text": "Multiply 72 × 2" },
+      { "text": "Multiply 144 × 10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "A student is solving 213 × 12 using split strategy.<br>Which of the following shows the correct method?",
+    "options": [
+      { "text": "(200 × 12) + (10 × 12) + (3 × 12)" },
+      { "text": "(210 × 12) + (3 × 12)" },
+      { "text": "(213 × 10) + (213 × 2)" },
+      { "text": "(100 × 12) + (110 × 12)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "A student solves 198 × 6 by writing:<br>(200 × 6) − (6 × 1) = 1200 − 6 = 1194.<br>What is the mistake?",
+    "options": [
+      { "text": "Subtracted 1 instead of 2" },
+      { "text": "Added instead of subtracting" },
+      { "text": "Subtracted 6 × 1 instead of 6 × 2" },
+      { "text": "Used wrong base number" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "In the multiplication 6×50×2×11, what should be the first step?",
+    "options": [
+      { "text": "Multiply 50 and 6" },
+      { "text": "Multiply 11 and 6" },
+      { "text": "Multiply 6 and 2" },
+      { "text": "Multiple 50 and 2" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "A student wants to solve 162 × 15 by using factors. He writes:<br>162 × 3 × 5. What should be the next step?",
+    "options": [
+      { "text": "Multiply 3 × 5 first" },
+      { "text": "Multiply 162 × 3 first" },
+      { "text": "Add 162 and 15" },
+      { "text": "Multiply 162 × 15 directly" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which of the following correctly uses halving to simplify 52 ÷ 4?",
+    "options": [
+      { "text": "52 ÷ 2 = 26, 4 ÷ 2 = 2, then 26 ÷ 2" },
+      { "text": "Halve dividend only: 52 ÷ 2 = 26, then 26 ÷ 4" },
+      { "text": "Halve divisor only: 4 ÷ 2 = 2, then 52 ÷ 2" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "A student wants to solve 96 ÷ 4. He writes:<br>\"96 ÷ 2 = 48\"<br>What is the next step?",
+    "options": [
+      { "text": "Divide 48 by 4" },
+      { "text": "Subtract 2 from 48" },
+      { "text": "Divide 48 by 2" },
+      { "text": "Multiply 48 by 2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following best decomposes the dividend in 198 ÷ 11?",
+    "options": [
+      { "text": "(33×6) ÷ 11" },
+      { "text": "(18×11) ÷ 11" },
+      { "text": "(66×3) ÷ 11" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Which method correctly simplifies 4200 ÷ 700?",
+    "options": [
+      { "text": "Divide both by 10" },
+      { "text": "Multiply both by 10" },
+      { "text": "Divide both by 100" },
+      { "text": "Divide only 42000 by 7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "A student is solving: 72 ÷ 18<br>He writes:<br>72 ÷ 6 = 12, and 18 ÷ 6 = 3<br>What should be the next step?",
+    "options": [
+      { "text": "Multiply 12 × 3" },
+      { "text": "Divide 12 by 3" },
+      { "text": "Add 12 and 3" },
+      { "text": "Multiply 6 by 3" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    }
+  ]
+}
